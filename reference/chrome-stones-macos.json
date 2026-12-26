@@ -1,0 +1,19 @@
+{
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "system": "Darwin 27.2.0",
+  "cpu": "Apple M2",
+  "ramGiB": 8,
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+  "readyMs": 871,
+  "width": 1280,
+  "height": 720,
+  "frames": 3568,
+  "throwsRequested": 3,
+  "stonesRemaining": 0,
+  "p50": 16.69999999999709,
+  "p95": 16.799999999995634,
+  "withinBudget": 0.9991591928251121,
+  "heapBefore": 54,
+  "heapAfter": 54
+}
